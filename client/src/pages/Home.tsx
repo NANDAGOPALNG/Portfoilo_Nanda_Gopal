@@ -32,7 +32,7 @@ export default function Home() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
               </span>
-              Available for Research & Development Roles
+              Building the Future with Agentic AI & RAG
             </div>
             
             <h1 className="text-5xl md:text-7xl font-bold font-display leading-tight mb-6">
@@ -41,8 +41,8 @@ export default function Home() {
             </h1>
             
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 font-light">
-              AI/ML Research Engineer specializing in <span className="text-foreground font-medium">NLP</span> & <span className="text-foreground font-medium">LLM Optimization</span>.
-              Building scalable GenAI applications and pushing the boundaries of inference.
+              AI Engineer specializing in <span className="text-foreground font-medium">Agentic AI</span> & <span className="text-foreground font-medium">RAG Systems</span>.
+              Building intelligent automations and scalable GenAI solutions with LangChain & n8n.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -109,17 +109,18 @@ export default function Home() {
       </section>
 
       {/* About Section */}
-      <section id="about" className="py-24 bg-secondary/20">
+      <section id="about" className="py-24 bg-secondary/20 relative">
+        <div className="absolute top-0 left-1/4 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading title="About Me" subtitle="My Journey" />
           
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
               <p>
-                I am a final-year Computer Science Engineering student with a deep passion for Artificial Intelligence and Machine Learning. My research focuses on making Large Language Models more efficient and accessible through optimization techniques like quantization and LoRA.
+                I am a final-year Computer Science Engineering student passionate about building practical AI systems. My work focuses on developing Agentic AI workflows and implementing Retrieval-Augmented Generation (RAG) to solve real-world automation challenges.
               </p>
               <p>
-                Currently, I'm working on scalable GenAI applications and contributing to open-source projects. I thrive in environments that challenge me to solve complex algorithmic problems.
+                Currently, I'm developing intelligent automations using LangChain and n8n, ensuring robust and scalable GenAI deployments. I thrive in environments that bridge the gap between AI models and functional applications.
               </p>
               
               <div className="bg-primary/5 border border-primary/20 p-6 rounded-xl flex items-start gap-4 mt-8">
@@ -215,58 +216,59 @@ export default function Home() {
       </section>
 
       {/* Skills Section */}
-      <section id="skills" className="py-24">
+      <section id="skills" className="py-24 relative overflow-hidden">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading title="Technical Skills" subtitle="My Toolkit" align="center" />
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto mt-12">
             <motion.div 
-              whileHover={{ y: -5 }}
-              className="bg-card p-6 rounded-xl border border-border shadow-sm"
+              whileHover={{ y: -5, scale: 1.02 }}
+              className="bg-card p-6 rounded-xl border border-border shadow-sm hover:border-primary/50 transition-all"
             >
               <Terminal className="w-10 h-10 text-primary mb-4" />
-              <h3 className="font-bold text-lg mb-4">Programming</h3>
+              <h3 className="font-bold text-lg mb-4">Core Tech</h3>
               <div className="flex flex-wrap gap-2">
-                {["Python", "C++", "SQL", "TypeScript"].map(s => (
+                {["Python", "Git", "SQL", "TypeScript", "N8N"].map(s => (
                   <Badge key={s} variant="secondary">{s}</Badge>
                 ))}
               </div>
             </motion.div>
 
             <motion.div 
-              whileHover={{ y: -5 }}
-              className="bg-card p-6 rounded-xl border border-border shadow-sm"
+              whileHover={{ y: -5, scale: 1.02 }}
+              className="bg-card p-6 rounded-xl border border-border shadow-sm hover:border-primary/50 transition-all"
             >
               <Cpu className="w-10 h-10 text-primary mb-4" />
-              <h3 className="font-bold text-lg mb-4">LLM & NLP</h3>
+              <h3 className="font-bold text-lg mb-4">Agentic AI & LLMs</h3>
               <div className="flex flex-wrap gap-2">
-                {["LLaMA-2", "LoRA", "HuggingFace", "Transformers", "LangChain"].map(s => (
+                {["Agentic AI", "LangChain", "RAG", "LLaMA-2", "HuggingFace"].map(s => (
                   <Badge key={s} variant="secondary">{s}</Badge>
                 ))}
               </div>
             </motion.div>
 
             <motion.div 
-              whileHover={{ y: -5 }}
-              className="bg-card p-6 rounded-xl border border-border shadow-sm"
+              whileHover={{ y: -5, scale: 1.02 }}
+              className="bg-card p-6 rounded-xl border border-border shadow-sm hover:border-primary/50 transition-all"
             >
               <Database className="w-10 h-10 text-primary mb-4" />
-              <h3 className="font-bold text-lg mb-4">Computer Vision</h3>
+              <h3 className="font-bold text-lg mb-4">ML Frameworks</h3>
               <div className="flex flex-wrap gap-2">
-                {["ViT", "EfficientNet", "OpenCV", "YOLO"].map(s => (
+                {["PyTorch", "TensorFlow", "Scikit-learn", "OpenCV"].map(s => (
                   <Badge key={s} variant="secondary">{s}</Badge>
                 ))}
               </div>
             </motion.div>
 
             <motion.div 
-              whileHover={{ y: -5 }}
-              className="bg-card p-6 rounded-xl border border-border shadow-sm"
+              whileHover={{ y: -5, scale: 1.02 }}
+              className="bg-card p-6 rounded-xl border border-border shadow-sm hover:border-primary/50 transition-all"
             >
               <Code2 className="w-10 h-10 text-primary mb-4" />
-              <h3 className="font-bold text-lg mb-4">MLOps & Tools</h3>
+              <h3 className="font-bold text-lg mb-4">Infrastructure</h3>
               <div className="flex flex-wrap gap-2">
-                {["AWS SageMaker", "Docker", "Git", "CI/CD", "WandB"].map(s => (
+                {["AWS SageMaker", "Docker", "CI/CD", "Vector DBs"].map(s => (
                   <Badge key={s} variant="secondary">{s}</Badge>
                 ))}
               </div>

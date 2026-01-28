@@ -15,12 +15,13 @@ interface ProjectProps {
 export function ProjectCard({ title, description, tags, metrics, delay = 0 }: ProjectProps) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 30 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0, scale: 0.95 }}
+      whileInView={{ opacity: 1, scale: 1 }}
+      whileHover={{ y: -10, transition: { duration: 0.2 } }}
       viewport={{ once: true }}
       transition={{ delay }}
     >
-      <Card className="h-full flex flex-col hover:border-primary/50 transition-colors duration-300">
+      <Card className="h-full flex flex-col hover:border-primary/50 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/10 bg-card/50 backdrop-blur-sm border-white/5">
         <CardHeader>
           <div className="flex justify-between items-start mb-2">
             <CardTitle className="text-xl font-display">{title}</CardTitle>
