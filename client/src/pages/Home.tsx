@@ -59,16 +59,16 @@ export default function Home() {
             </div>
 
             <div className="mt-12 flex gap-6">
-               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
+               <a href="https://github.com/nandagopal" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                  <Github className="w-6 h-6" />
                </a>
-               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
+               <a href="https://linkedin.com/in/nandagopal" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                  <Linkedin className="w-6 h-6" />
                </a>
-               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
+               <a href="https://leetcode.com/nandagopal" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                  <SiLeetcode className="w-6 h-6" />
                </a>
-               <a href="mailto:nanda@example.com" className="text-muted-foreground hover:text-primary transition-colors">
+               <a href="mailto:nandagopal@example.com" className="text-muted-foreground hover:text-primary transition-colors">
                  <Mail className="w-6 h-6" />
                </a>
             </div>
