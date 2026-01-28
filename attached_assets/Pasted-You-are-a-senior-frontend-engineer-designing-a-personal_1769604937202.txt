@@ -1,0 +1,87 @@
+You are a senior frontend engineer designing a personal portfolio website for an AI/ML Research Engineer with hands-on GenAI and LLM experience.
+
+Goal:
+Create a clean, modern, single-page portfolio website using only HTML, CSS, and minimal JavaScript.
+The site should be professional, research-oriented, and suitable for AI internships, ML engineering roles, and GenAI-focused teams.
+
+Target audience:
+AI recruiters, ML engineers, research mentors, startup founders.
+
+Profile details:
+Name: Nanda Gopal D
+Role: AI/ML Research Engineer | NLP & LLM
+Education: Bachelor of Engineering, CSE (AI & ML), Maharaja Institute of Technology (2023–2027)
+Achievement: Winner – Cosmocloud Low-Code Hackathon 2024
+
+Professional Experience:
+1. AI Intern (Part-time), Polygnan Foundation (Jan 2026 – Present)
+   - Built and prototyped practical GenAI applications and automations
+   - Researched emerging AI models and integrated them into scalable, education-focused systems
+   - Collaborated with core teams on AI-driven internal workflows
+
+2. Contributor, Hacktoberfest 2025
+   - Contributed to open-source data science and ML projects
+
+3. Contributor, Social Winter of Code (Jan 2025 – Mar 2025)
+   - Contributed to 5 NLP and deep learning projects
+   - Applied few-shot learning and optimized data pipelines
+   - Improved model inference speed by ~30% through prompt and algorithm optimization
+
+Projects:
+1. LawLite
+   - Generative legal assistant and summarization system
+   - Fine-tuned LLaMA-2-7B with LoRA on 7,000+ Supreme Court judgments
+   - Implemented semantic search and ranking for efficient legal research
+   - Tech: Python, HuggingFace, NLP, Transformers
+
+2. Vision Transformer Paper Replication
+   - Implemented and replicated a ViT model using transfer learning
+   - Achieved 93% accuracy
+   - Focused on research rigor, evaluation, and documentation
+
+3. Food Vision 101
+   - Customer-facing food classification AI application
+   - Built using EfficientNet with 95% multi-class accuracy
+   - Implemented data preprocessing, evaluation, and scalable cloud deployment
+   - Tech: Python, PyTorch, TensorFlow
+
+Skills (display in grouped sections, not a long list):
+- Programming & ML: Python, PyTorch, TensorFlow, Scikit-learn
+- LLM & NLP: LLaMA-2, LoRA, HuggingFace, Transformers, Prompt Engineering
+- Computer Vision: Vision Transformers, EfficientNet
+- MLOps & Cloud: AWS SageMaker, Model Deployment, CI/CD
+- Domains: NLP, Computer Vision, Data Science, Generative AI
+
+Required sections (in this order):
+1. Hero section with name, role, and concise value proposition
+2. About Me (technical, research-focused, concise)
+3. Projects section with visually distinct cards
+   - Each card must include: title, short description, tech stack, GitHub button placeholder
+4. Experience & Open Source Contributions
+5. Skills (grouped, visually clean)
+6. Contact section with placeholders for:
+   - Email
+   - GitHub
+   - LinkedIn
+   - LeetCode
+
+Design requirements:
+- Modern, minimal UI with a dark or neutral theme
+- Clean typography and spacing
+- Subtle hover effects and smooth scrolling
+- Fully responsive for mobile and desktop
+
+Technical constraints:
+- Use only HTML, CSS, and JavaScript
+- No frameworks or external UI libraries
+- Semantic HTML
+- Clean, well-commented code
+- Organize files as:
+  /index.html
+  /style.css
+  /script.js
+
+Output instructions:
+Generate the complete code for all files.
+Do not explain anything.
+Only output the final code.
