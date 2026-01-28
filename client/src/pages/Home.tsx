@@ -17,27 +17,44 @@ export default function Home() {
 
       {/* Hero Section */}
       <section id="hero" className="min-h-screen flex items-center justify-center pt-16 relative overflow-hidden">
-        {/* Background gradient effects */}
-        <div className="absolute top-20 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[100px] pointer-events-none" />
-        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-purple-500/10 rounded-full blur-[100px] pointer-events-none" />
+        {/* Animated Background Blobs */}
+        <div className="absolute top-0 -left-4 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob" />
+        <div className="absolute top-0 -right-4 w-72 h-72 bg-primary rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000" />
+        <div className="absolute -bottom-8 left-20 w-72 h-72 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000" />
 
-        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        {/* Floating Design Elements for Left Side */}
+        <div className="absolute left-10 top-1/4 hidden lg:block opacity-20">
+          <motion.div 
+            animate={{ y: [0, -20, 0], rotate: [0, 10, 0] }}
+            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+            className="w-16 h-16 border-2 border-primary rounded-lg rotate-12"
+          />
+        </div>
+        <div className="absolute left-20 bottom-1/4 hidden lg:block opacity-20">
+          <motion.div 
+            animate={{ y: [0, 20, 0], rotate: [0, -10, 0] }}
+            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+            className="w-12 h-12 border-2 border-accent rounded-full"
+          />
+        </div>
+
+        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/50 border border-primary/20 text-primary text-sm font-medium mb-6">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/50 border border-primary/20 text-primary text-sm font-medium mb-6 hover:bg-primary/10 transition-colors cursor-default">
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
               </span>
-              Building the Future with Agentic AI & RAG
+              Architecting Agentic AI & RAG Solutions
             </div>
             
             <h1 className="text-5xl md:text-7xl font-bold font-display leading-tight mb-6">
               Hi, I'm <br />
-              <span className="text-gradient">Nanda Gopal D</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-purple-400 animate-gradient-x">Nanda Gopal D</span>
             </h1>
             
             <p className="text-xl md:text-2xl text-muted-foreground mb-8 font-light">
@@ -154,8 +171,9 @@ export default function Home() {
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="py-24">
-        <div className="max-w-7xl mx-auto px-6">
+      <section id="projects" className="py-24 relative overflow-hidden">
+        <div className="absolute -right-20 top-0 w-96 h-96 bg-primary/5 rounded-full blur-[120px] pointer-events-none animate-pulse-slow" />
+        <div className="max-w-7xl mx-auto px-6 relative z-10">
           <SectionHeading title="Featured Projects" subtitle="What I've Built" />
           
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
