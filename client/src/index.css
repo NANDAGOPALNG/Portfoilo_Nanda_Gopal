@@ -53,9 +53,26 @@
   100% { box-shadow: 0 0 5px hsl(var(--accent)), 0 0 10px hsl(var(--accent)); }
 }
 
-@keyframes grid-move {
-  0% { transform: translateY(0); }
-  100% { transform: translateY(50px); }
+@keyframes glitch {
+  0% { transform: translate(0); text-shadow: -2px 0 hsl(var(--primary)), 2px 0 hsl(var(--accent)); }
+  25% { transform: translate(-2px, 2px); text-shadow: 2px 0 hsl(var(--primary)), -2px 0 hsl(var(--accent)); }
+  50% { transform: translate(2px, -2px); text-shadow: -2px 0 hsl(var(--primary)), 2px 0 hsl(var(--accent)); }
+  75% { transform: translate(-2px, -2px); text-shadow: 2px 0 hsl(var(--primary)), -2px 0 hsl(var(--accent)); }
+  100% { transform: translate(0); text-shadow: -2px 0 hsl(var(--primary)), 2px 0 hsl(var(--accent)); }
+}
+
+.glitch-text:hover {
+  animation: glitch 0.3s infinite;
+}
+
+@keyframes text-glow {
+  0% { text-shadow: 0 0 10px hsl(var(--primary) / 0.5), 0 0 20px hsl(var(--primary) / 0.3); }
+  50% { text-shadow: 0 0 20px hsl(var(--primary) / 0.8), 0 0 40px hsl(var(--primary) / 0.5); }
+  100% { text-shadow: 0 0 10px hsl(var(--primary) / 0.5), 0 0 20px hsl(var(--primary) / 0.3); }
+}
+
+.animate-text-glow {
+  animation: text-glow 2s infinite ease-in-out;
 }
 
 .neon-glow {

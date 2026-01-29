@@ -36,18 +36,18 @@ export default function Home() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
               </span>
-              Architecting Agentic AI & RAG Solutions
+              Developer • AI Engineer • Agentic AI Specialist
             </div>
             
             <h1 className="text-6xl md:text-9xl font-black font-display tracking-tighter leading-none mb-8">
               <span className="text-white">HI, I'M</span> <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-primary animate-gradient-x drop-shadow-[0_0_15px_rgba(168,85,247,0.5)]">NANDA GOPAL D</span>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-primary animate-gradient-x drop-shadow-[0_0_15px_rgba(168,85,247,0.5)] glitch-text cursor-pointer animate-text-glow">NANDA GOPAL D</span>
             </h1>
             
-            <p className="text-xl md:text-3xl text-muted-foreground max-w-3xl mb-12 font-light tracking-tight leading-relaxed">
-              AI Engineer specializing in <span className="text-white font-semibold">Agentic AI</span> & <span className="text-accent font-semibold neon-text">RAG Systems</span>.
+            <p className="text-xl md:text-3xl text-muted-foreground max-w-4xl mb-12 font-light tracking-tight leading-relaxed">
+              Full-Stack <span className="text-white font-semibold">Developer</span> & <span className="text-primary font-semibold">AI Engineer</span>.
               <br className="hidden md:block" />
-              Building intelligent automations and scalable GenAI solutions.
+              Specializing in <span className="text-accent font-semibold neon-text">Agentic AI</span> & <span className="text-white font-semibold">Intelligent Automations</span>.
             </p>
 
             <div className="flex flex-wrap justify-center gap-6">
