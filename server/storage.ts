@@ -7,7 +7,7 @@ export interface IStorage {
 
 export class DatabaseStorage implements IStorage {
   async createMessage(insertMessage: InsertMessage): Promise<Message> {
-    const [message] = await db
+    const [message] = await db!
       .insert(messages)
       .values(insertMessage)
       .returning();
@@ -15,4 +15,21 @@ export class DatabaseStorage implements IStorage {
   }
 }
 
-export const storage = new DatabaseStorage();
+export class MemStorage implements IStorage {
+  private messages: Map<number, Message>;
+  private currentId: number;
+
+  constructor() {
+    this.messages = new Map();
+    this.currentId = 1;
+  }
+
+  async createMessage(insertMessage: InsertMessage): Promise<Message> {
+    const id = this.currentId++;
+    const message: Message = { ...insertMessage, id, createdAt: new Date() };
+    this.messages.set(id, message);
+    return message;
+  }
+}
+
+export const storage = process.env.DATABASE_URL ? new DatabaseStorage() : new MemStorage();
