@@ -8,25 +8,20 @@ interface SectionHeadingProps {
 
 export function SectionHeading({ title, subtitle, align = "left" }: SectionHeadingProps) {
   return (
-    <div className={`mb-12 ${align === "center" ? "text-center" : "text-left"}`}>
-      <motion.h2 
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
+    <div className={`mb-16 ${align === "center" ? "text-center" : "text-left"}`}>
+      <motion.div
+        initial={{ opacity: 0, x: align === "center" ? 0 : -20 }}
+        whileInView={{ opacity: 1, x: 0 }}
         viewport={{ once: true }}
-        className="text-3xl md:text-4xl font-bold font-display text-gradient inline-block"
       >
-        {title}
-      </motion.h2>
-      {subtitle && (
-        <motion.div 
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.1 }}
-          className="mt-4 h-1 w-20 bg-primary rounded-full"
-          style={{ margin: align === "center" ? "1rem auto" : "1rem 0" }}
-        />
-      )}
+        <span className="text-accent font-mono text-sm tracking-widest uppercase mb-4 block drop-shadow-[0_0_8px_hsl(var(--accent))]">
+          {subtitle}
+        </span>
+        <h2 className="text-4xl md:text-6xl font-black font-display text-white mb-4 tracking-tighter uppercase italic">
+          {title}
+        </h2>
+        <div className={`h-1.5 w-24 bg-gradient-to-r from-primary to-accent rounded-full ${align === "center" ? "mx-auto" : ""} neon-glow`} />
+      </motion.div>
     </div>
   );
 }

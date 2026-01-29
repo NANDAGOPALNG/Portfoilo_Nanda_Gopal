@@ -21,7 +21,8 @@ export function ProjectCard({ title, description, tags, metrics, delay = 0 }: Pr
       viewport={{ once: true }}
       transition={{ delay }}
     >
-      <Card className="h-full flex flex-col hover:border-primary/50 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/10 bg-card/50 backdrop-blur-sm border-white/5">
+      <Card className="h-full flex flex-col hover:border-primary transition-all duration-300 hover:shadow-[0_0_20px_rgba(168,85,247,0.3)] bg-card/40 backdrop-blur-md border-primary/20 relative group overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity" />
         <CardHeader>
           <div className="flex justify-between items-start mb-2">
             <CardTitle className="text-xl font-display">{title}</CardTitle>

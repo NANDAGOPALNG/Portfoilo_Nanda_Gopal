@@ -15,30 +15,62 @@
   --popover: 222 47% 11%;
   --popover-foreground: 210 40% 98%;
 
-  --primary: 262 83% 58%; /* Vibrant Purple */
+  --primary: 280 100% 70%; /* Neon Purple */
   --primary-foreground: 210 40% 98%;
 
-  --secondary: 217 33% 17%;
+  --secondary: 222 47% 11%;
   --secondary-foreground: 210 40% 98%;
 
-  --muted: 217 33% 17%;
+  --muted: 222 47% 11%;
   --muted-foreground: 215 20% 65%;
 
-  --accent: 280 80% 60%; /* Magenta/Pink accent */
-  --accent-foreground: 210 40% 98%;
+  --accent: 180 100% 50%; /* Neon Cyan */
+  --accent-foreground: 222 47% 11%;
 
   --destructive: 0 62.8% 30.6%;
   --destructive-foreground: 210 40% 98%;
 
-  --border: 217 33% 20%;
-  --input: 217 33% 20%;
-  --ring: 262 83% 58%;
+  --border: 280 100% 50% / 0.2;
+  --input: 280 100% 50% / 0.2;
+  --ring: 280 100% 70%;
 
-  --radius: 0.75rem;
+  --radius: 0.5rem;
 
   --font-sans: 'Inter', sans-serif;
   --font-display: 'Space Grotesk', sans-serif;
-  --font-mono: 'JetBrains Mono', monospace;
+  --font-mono: 'Fira Code', monospace;
+}
+
+@keyframes neon-pulse {
+  0% { box-shadow: 0 0 5px hsl(var(--primary)), 0 0 10px hsl(var(--primary)); }
+  50% { box-shadow: 0 0 15px hsl(var(--primary)), 0 0 30px hsl(var(--primary)); }
+  100% { box-shadow: 0 0 5px hsl(var(--primary)), 0 0 10px hsl(var(--primary)); }
+}
+
+@keyframes neon-pulse-cyan {
+  0% { box-shadow: 0 0 5px hsl(var(--accent)), 0 0 10px hsl(var(--accent)); }
+  50% { box-shadow: 0 0 15px hsl(var(--accent)), 0 0 30px hsl(var(--accent)); }
+  100% { box-shadow: 0 0 5px hsl(var(--accent)), 0 0 10px hsl(var(--accent)); }
+}
+
+@keyframes grid-move {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(50px); }
+}
+
+.neon-glow {
+  animation: neon-pulse 3s infinite ease-in-out;
+}
+
+.neon-glow-cyan {
+  animation: neon-pulse-cyan 3s infinite ease-in-out;
+}
+
+.bg-grid-neon {
+  background-image: linear-gradient(to right, hsl(var(--primary) / 0.1) 1px, transparent 1px),
+                    linear-gradient(to bottom, hsl(var(--primary) / 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  animation: grid-move 5s linear infinite;
 }
 
 @keyframes float {

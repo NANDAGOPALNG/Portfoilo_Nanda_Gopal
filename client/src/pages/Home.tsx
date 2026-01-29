@@ -16,110 +16,63 @@ export default function Home() {
       <NavBar />
 
       {/* Hero Section */}
-      <section id="hero" className="min-h-screen flex items-center justify-center pt-16 relative overflow-hidden">
+      <section id="hero" className="min-h-screen flex items-center justify-center pt-16 relative overflow-hidden bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-purple-900/20 via-background to-background">
+        {/* Neon Grid Background */}
+        <div className="absolute inset-0 bg-grid-neon opacity-20 pointer-events-none" />
+        
         {/* Animated Background Blobs */}
-        <div className="absolute top-0 -left-4 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob" />
-        <div className="absolute top-0 -right-4 w-72 h-72 bg-primary rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000" />
-        <div className="absolute -bottom-8 left-20 w-72 h-72 bg-pink-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-4000" />
+        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/30 rounded-full mix-blend-screen filter blur-[120px] animate-blob" />
+        <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent/30 rounded-full mix-blend-screen filter blur-[120px] animate-blob animation-delay-4000" />
 
-        {/* Floating Design Elements for Left Side */}
-        <div className="absolute left-10 top-1/4 hidden lg:block opacity-20">
-          <motion.div 
-            animate={{ y: [0, -20, 0], rotate: [0, 10, 0] }}
-            transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-            className="w-16 h-16 border-2 border-primary rounded-lg rotate-12"
-          />
-        </div>
-        <div className="absolute left-20 bottom-1/4 hidden lg:block opacity-20">
-          <motion.div 
-            animate={{ y: [0, 20, 0], rotate: [0, -10, 0] }}
-            transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            className="w-12 h-12 border-2 border-accent rounded-full"
-          />
-        </div>
-
-        <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+        <div className="max-w-7xl mx-auto px-6 relative z-10 text-center">
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8 }}
+            className="flex flex-col items-center"
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/50 border border-primary/20 text-primary text-sm font-medium mb-6 hover:bg-primary/10 transition-colors cursor-default">
-              <span className="relative flex h-2 w-2">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/50 text-primary text-sm font-bold mb-8 neon-glow backdrop-blur-sm">
+              <span className="relative flex h-2.5 w-2.5">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
               </span>
               Architecting Agentic AI & RAG Solutions
             </div>
             
-            <h1 className="text-5xl md:text-7xl font-bold font-display leading-tight mb-6">
-              Hi, I'm <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-purple-400 animate-gradient-x">Nanda Gopal D</span>
+            <h1 className="text-6xl md:text-9xl font-black font-display tracking-tighter leading-none mb-8">
+              <span className="text-white">HI, I'M</span> <br />
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-primary animate-gradient-x drop-shadow-[0_0_15px_rgba(168,85,247,0.5)]">NANDA GOPAL D</span>
             </h1>
             
-            <p className="text-xl md:text-2xl text-muted-foreground mb-8 font-light">
-              AI Engineer specializing in <span className="text-foreground font-medium">Agentic AI</span> & <span className="text-foreground font-medium">RAG Systems</span>.
-              Building intelligent automations and scalable GenAI solutions with LangChain & n8n.
+            <p className="text-xl md:text-3xl text-muted-foreground max-w-3xl mb-12 font-light tracking-tight leading-relaxed">
+              AI Engineer specializing in <span className="text-white font-semibold">Agentic AI</span> & <span className="text-accent font-semibold neon-text">RAG Systems</span>.
+              <br className="hidden md:block" />
+              Building intelligent automations and scalable GenAI solutions.
             </p>
 
-            <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="text-base h-12 px-8" asChild>
+            <div className="flex flex-wrap justify-center gap-6">
+              <Button size="lg" className="text-lg h-14 px-10 bg-primary hover:bg-primary/80 neon-glow transition-all duration-300" asChild>
                 <ScrollLink to="projects" smooth={true} duration={500} className="cursor-pointer">
-                  View Projects
+                  Explore Work
                 </ScrollLink>
               </Button>
-              <Button size="lg" variant="outline" className="text-base h-12 px-8" asChild>
+              <Button size="lg" variant="outline" className="text-lg h-14 px-10 border-accent text-accent hover:bg-accent/10 neon-glow-cyan transition-all duration-300" asChild>
                 <ScrollLink to="contact" smooth={true} duration={500} className="cursor-pointer">
-                  Contact Me
+                  Get in Touch
                 </ScrollLink>
               </Button>
             </div>
 
-            <div className="mt-12 flex gap-6">
-               <a href="https://github.com/nandagopal" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+            <div className="mt-16 flex gap-8">
+               <a href="https://github.com/nandagopal" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary border border-primary/20 text-muted-foreground hover:text-primary hover:border-primary transition-all duration-300 hover:scale-110 neon-glow">
                  <Github className="w-6 h-6" />
                </a>
-               <a href="https://linkedin.com/in/nandagopal" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+               <a href="https://linkedin.com/in/nandagopal" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary border border-primary/20 text-muted-foreground hover:text-primary hover:border-primary transition-all duration-300 hover:scale-110 neon-glow">
                  <Linkedin className="w-6 h-6" />
                </a>
-               <a href="https://leetcode.com/nandagopal" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+               <a href="https://leetcode.com/nandagopal" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary border border-primary/20 text-muted-foreground hover:text-primary hover:border-primary transition-all duration-300 hover:scale-110 neon-glow">
                  <SiLeetcode className="w-6 h-6" />
                </a>
-               <a href="mailto:nandagopal@example.com" className="text-muted-foreground hover:text-primary transition-colors">
-                 <Mail className="w-6 h-6" />
-               </a>
-            </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="relative hidden md:block"
-          >
-            <div className="aspect-square rounded-full bg-gradient-to-tr from-primary/20 to-transparent border border-white/10 p-12 relative">
-               {/* Abstract geometric representation of AI/Neural Network */}
-               <div className="absolute inset-0 flex items-center justify-center">
-                 <div className="grid grid-cols-3 gap-8 opacity-50">
-                   {[...Array(9)].map((_, i) => (
-                     <motion.div 
-                       key={i}
-                       className="w-4 h-4 rounded-full bg-primary"
-                       animate={{ 
-                         scale: [1, 1.5, 1],
-                         opacity: [0.5, 1, 0.5]
-                       }}
-                       transition={{
-                         duration: 3,
-                         repeat: Infinity,
-                         delay: i * 0.2
-                       }}
-                     />
-                   ))}
-                 </div>
-               </div>
-               <div className="absolute inset-0 border border-primary/20 rounded-full animate-[spin_10s_linear_infinite]" />
-               <div className="absolute inset-4 border border-white/10 rounded-full animate-[spin_15s_linear_infinite_reverse]" />
             </div>
           </motion.div>
         </div>
