@@ -19,7 +19,7 @@ export default function Home() {
       <section id="hero" className="min-h-screen flex items-center justify-center pt-16 relative overflow-hidden bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-purple-900/20 via-background to-background">
         {/* Neon Grid Background */}
         <div className="absolute inset-0 bg-grid-neon opacity-20 pointer-events-none" />
-        
+
         {/* Animated Background Blobs */}
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/30 rounded-full mix-blend-screen filter blur-[120px] animate-blob" />
         <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-accent/30 rounded-full mix-blend-screen filter blur-[120px] animate-blob animation-delay-4000" />
@@ -38,12 +38,12 @@ export default function Home() {
               </span>
               Developer • AI Engineer • Agentic AI Specialist
             </div>
-            
+
             <h1 className="text-6xl md:text-9xl font-black font-display tracking-tighter leading-none mb-8">
               <span className="text-white">HI, I'M</span> <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-accent to-primary animate-gradient-x drop-shadow-[0_0_15px_rgba(168,85,247,0.5)] glitch-text cursor-pointer animate-text-glow">NANDA GOPAL D</span>
             </h1>
-            
+
             <p className="text-xl md:text-3xl text-muted-foreground max-w-4xl mb-12 font-light tracking-tight leading-relaxed">
               Full-Stack <span className="text-white font-semibold">Developer</span> & <span className="text-primary font-semibold">AI Engineer</span>.
               <br className="hidden md:block" />
@@ -64,15 +64,15 @@ export default function Home() {
             </div>
 
             <div className="mt-16 flex gap-8">
-               <a href="https://github.com/nandagopal" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary border border-primary/20 text-muted-foreground hover:text-primary hover:border-primary transition-all duration-300 hover:scale-110 neon-glow">
-                 <Github className="w-6 h-6" />
-               </a>
-               <a href="https://linkedin.com/in/nandagopal" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary border border-primary/20 text-muted-foreground hover:text-primary hover:border-primary transition-all duration-300 hover:scale-110 neon-glow">
-                 <Linkedin className="w-6 h-6" />
-               </a>
-               <a href="https://leetcode.com/nandagopal" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary border border-primary/20 text-muted-foreground hover:text-primary hover:border-primary transition-all duration-300 hover:scale-110 neon-glow">
-                 <SiLeetcode className="w-6 h-6" />
-               </a>
+              <a href="https://github.com/NANDAGOPALNG" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary border border-primary/20 text-muted-foreground hover:text-primary hover:border-primary transition-all duration-300 hover:scale-110 neon-glow">
+                <Github className="w-6 h-6" />
+              </a>
+              <a href="https://www.linkedin.com/in/nanda-gopal-d-1b623229b/" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary border border-primary/20 text-muted-foreground hover:text-primary hover:border-primary transition-all duration-300 hover:scale-110 neon-glow">
+                <Linkedin className="w-6 h-6" />
+              </a>
+              <a href="https://leetcode.com/u/NANDAGOPALNG/" target="_blank" rel="noopener noreferrer" className="p-3 rounded-full bg-secondary border border-primary/20 text-muted-foreground hover:text-primary hover:border-primary transition-all duration-300 hover:scale-110 neon-glow">
+                <SiLeetcode className="w-6 h-6" />
+              </a>
             </div>
           </motion.div>
         </div>
@@ -83,7 +83,7 @@ export default function Home() {
         <div className="absolute top-0 left-1/4 w-64 h-64 bg-primary/5 rounded-full blur-3xl pointer-events-none" />
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading title="About Me" subtitle="My Journey" />
-          
+
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
               <p>
@@ -92,7 +92,7 @@ export default function Home() {
               <p>
                 Currently, I'm developing intelligent automations using LangChain and n8n, ensuring robust and scalable GenAI deployments. I thrive in environments that bridge the gap between AI models and functional applications.
               </p>
-              
+
               <div className="bg-primary/5 border border-primary/20 p-6 rounded-xl flex items-start gap-4 mt-8">
                 <Award className="w-8 h-8 text-primary shrink-0 mt-1" />
                 <div>
@@ -107,7 +107,7 @@ export default function Home() {
                 <span className="w-1 h-6 bg-primary rounded-full" />
                 Education
               </h3>
-              
+
               <div className="space-y-8">
                 <div>
                   <div className="flex justify-between items-start mb-1">
@@ -128,7 +128,7 @@ export default function Home() {
         <div className="absolute -right-20 top-0 w-96 h-96 bg-primary/5 rounded-full blur-[120px] pointer-events-none animate-pulse-slow" />
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <SectionHeading title="Featured Projects" subtitle="What I've Built" />
-          
+
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <ProjectCard
               title="LawLite"
@@ -159,23 +159,23 @@ export default function Home() {
       <section id="experience" className="py-24 bg-secondary/20">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading title="Experience" subtitle="My Career Path" />
-          
+
           <div className="max-w-3xl">
-            <ExperienceItem 
+            <ExperienceItem
               role="AI Intern"
               company="Polygnan Foundation"
               period="Jan 2026 – Present"
               description="Working on developing educational AI tools and optimizing model inference pipelines for low-resource devices."
               index={0}
             />
-            <ExperienceItem 
+            <ExperienceItem
               role="Open Source Contributor"
               company="Hacktoberfest 2025"
               period="Oct 2025"
               description="Contributed to major ML repositories, focusing on documentation and bug fixes in transformer libraries."
               index={1}
             />
-            <ExperienceItem 
+            <ExperienceItem
               role="Contributor"
               company="Social Winter of Code"
               period="Jan 2025 – Mar 2025"
@@ -191,9 +191,9 @@ export default function Home() {
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[120px] pointer-events-none" />
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading title="Technical Skills" subtitle="My Toolkit" align="center" />
-          
+
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto mt-12">
-            <motion.div 
+            <motion.div
               whileHover={{ y: -5, scale: 1.02 }}
               className="bg-card p-6 rounded-xl border border-border shadow-sm hover:border-primary/50 transition-all"
             >
@@ -206,7 +206,7 @@ export default function Home() {
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               whileHover={{ y: -5, scale: 1.02 }}
               className="bg-card p-6 rounded-xl border border-border shadow-sm hover:border-primary/50 transition-all"
             >
@@ -219,7 +219,7 @@ export default function Home() {
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               whileHover={{ y: -5, scale: 1.02 }}
               className="bg-card p-6 rounded-xl border border-border shadow-sm hover:border-primary/50 transition-all"
             >
@@ -232,7 +232,7 @@ export default function Home() {
               </div>
             </motion.div>
 
-            <motion.div 
+            <motion.div
               whileHover={{ y: -5, scale: 1.02 }}
               className="bg-card p-6 rounded-xl border border-border shadow-sm hover:border-primary/50 transition-all"
             >
@@ -252,39 +252,39 @@ export default function Home() {
       <section id="contact" className="py-24 bg-gradient-to-b from-secondary/20 to-background">
         <div className="max-w-7xl mx-auto px-6">
           <SectionHeading title="Get In Touch" subtitle="Let's Collaborate" align="center" />
-          
+
           <div className="max-w-2xl mx-auto mt-12">
             <div className="bg-card border border-border rounded-2xl p-8 shadow-2xl relative overflow-hidden">
-               {/* Decorative elements */}
-               <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full pointer-events-none" />
-               
-               <h3 className="text-xl font-medium mb-6 text-center">
-                 Have a project in mind or want to discuss AI research? 
-                 <br /> <span className="text-muted-foreground text-base">Drop me a message below.</span>
-               </h3>
+              {/* Decorative elements */}
+              <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-bl-full pointer-events-none" />
 
-               <ContactForm />
+              <h3 className="text-xl font-medium mb-6 text-center">
+                Have a project in mind or want to discuss AI research?
+                <br /> <span className="text-muted-foreground text-base">Drop me a message below.</span>
+              </h3>
 
-               <div className="mt-12 flex justify-center gap-8 pt-8 border-t border-border/50">
-                  <a href="#" className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors group">
-                    <div className="p-3 bg-secondary rounded-full group-hover:bg-primary/10 transition-colors">
-                      <Mail className="w-5 h-5" />
-                    </div>
-                    <span className="text-xs">Email</span>
-                  </a>
-                  <a href="#" className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors group">
-                    <div className="p-3 bg-secondary rounded-full group-hover:bg-primary/10 transition-colors">
-                      <Linkedin className="w-5 h-5" />
-                    </div>
-                    <span className="text-xs">LinkedIn</span>
-                  </a>
-                  <a href="#" className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors group">
-                    <div className="p-3 bg-secondary rounded-full group-hover:bg-primary/10 transition-colors">
-                      <Github className="w-5 h-5" />
-                    </div>
-                    <span className="text-xs">GitHub</span>
-                  </a>
-               </div>
+              <ContactForm />
+
+              <div className="mt-12 flex justify-center gap-8 pt-8 border-t border-border/50">
+                <a href="#" className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors group">
+                  <div className="p-3 bg-secondary rounded-full group-hover:bg-primary/10 transition-colors">
+                    <Mail className="w-5 h-5" />
+                  </div>
+                  <span className="text-xs">Email</span>
+                </a>
+                <a href="https://www.linkedin.com/in/nanda-gopal-d-1b623229b/" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors group">
+                  <div className="p-3 bg-secondary rounded-full group-hover:bg-primary/10 transition-colors">
+                    <Linkedin className="w-5 h-5" />
+                  </div>
+                  <span className="text-xs">LinkedIn</span>
+                </a>
+                <a href="https://github.com/NANDAGOPALNG" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors group">
+                  <div className="p-3 bg-secondary rounded-full group-hover:bg-primary/10 transition-colors">
+                    <Github className="w-5 h-5" />
+                  </div>
+                  <span className="text-xs">GitHub</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
